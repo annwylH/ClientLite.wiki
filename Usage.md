@@ -7,4 +7,6 @@ As you can see from the image, there is a table for results and several buttons 
 
 ![addclient](https://github.com/annwylH/ClientLite/blob/master/addClient.jpg/)
 
-You enter the first and last name of your client and their phone number and press ok. 
+You enter the first and last name of your client and their phone number and press ok. If the application is able to perform the operation, you get a message like this.
+
+![clientadded](https://github.com/annwylH/ClientLite/blob/master/clientAdded.jpg)
