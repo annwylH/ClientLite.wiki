@@ -1,1 +1,2 @@
-To get started, you need to have set up an SQL server. The 
+To get started, you need to have set up an SQL server. The creatCLientLiteDatabase.sql document contains a script for creating the database. If your are just testing, feel free to use the script in its entirety. I you wish to use your own data, please delete from the script everything from line 59 onward, as these lines of script are for inserting some test data into the database.
+You will need the five code files to test the application. Please note, that you will need to insert your SQL server password into the documents ClientQueries.java and TreatmentsQueries.java, on lines 16 and 15 respectively.
