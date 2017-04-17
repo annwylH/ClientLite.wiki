@@ -1,0 +1,1 @@
+To get started, you need to have set up an SQL server. The 
